@@ -2,8 +2,8 @@
 
 **Quest:** G1 — GRC Scout  
 **Status:** Complete  
-**XP earned:** 100  
-**Experience level:** Beginner  
+
+
 **Framework:** NIST Cybersecurity Framework (CSF) 2.0
 
 ## Scenario and scope
